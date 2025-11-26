@@ -4,7 +4,7 @@
   "dependencies": ["."],
   "graphs": {
     "raw_web": "./agents/raw_web/agent.py:graph",
-    "enhanced_markdown": "./agents/enhanced_markdown/agent.py:graph"
+    "enhanced_markdown": "./agents/l0/enhanced_markdown/agent.py:graph"
   },
   "env": ".env"
 }
